@@ -1,12 +1,8 @@
 {
-  "build": 2,
-  "version": "1.1.0",
+  "build": 3,
+  "version": "1.2.0",
   "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.1.0/contractor-accountant.apk",
   "notes": [
-    "تحديث التطبيق داخلياً مع إشعار عند وجود إصدار جديد",
-    "قفل بـ Google Authenticator ومؤقت إعادة القفل",
-    "اختيار نوع الطباعة (A4 / حرارية 80 / حرارية 58) عند أي طباعة",
-    "ملخص مشروع جديد مع المتبقي من العطاء",
-    "تحسين نموذج الأجور وشعار الشركة داخل التطبيق"
+    "اختبار نافذة التحديث"
   ]
 }
