@@ -1,12 +1,11 @@
 ﻿{
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.4/contractor-accountant.apk",
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.5/contractor-accountant.apk",
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
-    "build":  7,
-    "version":  "1.2.4",
+    "build":  8,
+    "version":  "1.2.5",
     "notes":  [
-                  "المؤسسة: إنشاء مؤسسة ودعوة الموظفين برمز أو QR وتوزيعهم على المشاريع",
-                  "قسيمة راتب لكل موظف (أساسي + إضافات - حسومات - سلف) مع إرسالها واتساب",
-                  "معاينة قبل الطباعة لكل أزرار الطباعة",
-                  "تحسين تسجيل الدخول بحساب جوجل"
+                  "إضافة موظف من قائمة المشروع: توزيع موظفي المؤسسة على المشاريع بصلاحية تعديل أو قراءة",
+                  "الطباعة الحرارية: تحويل الفاتورة إلى PDF ومشاركتها لاختيار الطابعة",
+                  "معاينة قبل الطباعة من بطاقة المشروع"
               ]
 }
