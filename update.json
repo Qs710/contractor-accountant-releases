@@ -1,11 +1,13 @@
-{
-    "build":  4,
-    "version":  "1.2.1",
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.1/contractor-accountant.apk",
+﻿{
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.2/contractor-accountant.apk",
+    "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
+    "build":  5,
+    "version":  "1.2.2",
     "notes":  [
-                  "خيار إرسال التطبيق في حول التطبيق: رمز QR ورابط لتنزيل أحدث نسخة",
-                  "الانضمام إلى مشروع بمسح رمز QR",
-                  "تصميم جديد لبطاقات المشاريع"
-              ],
-    "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6"
+                  "تنسيق الطباعة في الإعدادات: التحكم بأعمدة الفاتورة ومحتواها وعناوينها (A4 والحرارية)",
+                  "الفاتورة الحرارية بجدول: رقم، صنف، وحدة، كمية، إفرادي، مجموع",
+                  "جدول A4 من اليمين إلى اليسار",
+                  "تسجيل الخروج من السحابة مع حذف النسخ الاحتياطية أو الاحتفاظ بها",
+                  "قائمة ثلاث نقاط موحدة داخل المشروع"
+              ]
 }
