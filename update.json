@@ -1,10 +1,11 @@
 {
-  "build": 4,
-  "version": "1.2.1",
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.1/contractor-accountant.apk",
-  "notes": [
-    "خيار إرسال التطبيق في حول التطبيق: رمز QR ورابط لتنزيل أحدث نسخة",
-    "الانضمام إلى مشروع بمسح رمز QR",
-    "تصميم جديد لبطاقات المشاريع"
-  ]
+    "build":  4,
+    "version":  "1.2.1",
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.1/contractor-accountant.apk",
+    "notes":  [
+                  "خيار إرسال التطبيق في حول التطبيق: رمز QR ورابط لتنزيل أحدث نسخة",
+                  "الانضمام إلى مشروع بمسح رمز QR",
+                  "تصميم جديد لبطاقات المشاريع"
+              ],
+    "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6"
 }
