@@ -1,12 +1,10 @@
 {
-  "build": 3,
-  "version": "1.2.0",
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.0/contractor-accountant.apk",
+  "build": 4,
+  "version": "1.2.1",
+  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.1/contractor-accountant.apk",
   "notes": [
-    "الانضمام إلى مشروع بمسح رمز QR بالكاميرا (من المشاريع ⋮)",
-    "إنشاء رمز QR دعوة بصلاحية محرر أو مشاهد (من ⋮ المشروع)",
-    "تصميم جديد لبطاقات المشاريع مع شريط تقدم المصروف والمتبقي",
-    "نسخ احتياطي تلقائي (بعد كل عملية أو كل N دقيقة)",
-    "تحسين نافذة التحديث وإكمال التثبيت تلقائياً بعد منح الإذن"
+    "خيار إرسال التطبيق في حول التطبيق: رمز QR ورابط لتنزيل أحدث نسخة",
+    "الانضمام إلى مشروع بمسح رمز QR",
+    "تصميم جديد لبطاقات المشاريع"
   ]
 }
