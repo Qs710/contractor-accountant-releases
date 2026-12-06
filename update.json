@@ -1,11 +1,12 @@
 ﻿{
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.3/contractor-accountant.apk",
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.4/contractor-accountant.apk",
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
-    "build":  6,
-    "version":  "1.2.3",
+    "build":  7,
+    "version":  "1.2.4",
     "notes":  [
-                  "تبويب الموظفين: بيانات الموظفين ورواتبهم الشهرية",
-                  "تبويب الرواتب: سلف وحسومات وراتب لكل شهر مع المتبقي المستحق",
-                  "شريط سفلي بخيارات الموظفين والرواتب"
+                  "المؤسسة: إنشاء مؤسسة ودعوة الموظفين برمز أو QR وتوزيعهم على المشاريع",
+                  "قسيمة راتب لكل موظف (أساسي + إضافات - حسومات - سلف) مع إرسالها واتساب",
+                  "معاينة قبل الطباعة لكل أزرار الطباعة",
+                  "تحسين تسجيل الدخول بحساب جوجل"
               ]
 }
