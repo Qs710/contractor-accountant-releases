@@ -1,11 +1,10 @@
 ﻿{
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.5/contractor-accountant.apk",
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.6/contractor-accountant.apk",
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
-    "build":  8,
-    "version":  "1.2.5",
+    "build":  9,
+    "version":  "1.2.6",
     "notes":  [
-                  "إضافة موظف من قائمة المشروع: توزيع موظفي المؤسسة على المشاريع بصلاحية تعديل أو قراءة",
-                  "الطباعة الحرارية: تحويل الفاتورة إلى PDF ومشاركتها لاختيار الطابعة",
-                  "معاينة قبل الطباعة من بطاقة المشروع"
+                  "ربط الموظفين بالمشاريع: اختيار مشاريع الموظف، فلتر بالمشروع، وخيار موظفو المشروع",
+                  "قسيمة الراتب تُرسل ملف PDF عبر واتساب إلى رقم الموظف"
               ]
 }
