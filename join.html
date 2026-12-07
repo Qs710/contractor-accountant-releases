@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دعوة - محاسب المقاول</title>
+<style>body{font-family:sans-serif;text-align:center;padding:32px;background:#f4f6f8}
+a.b{display:block;max-width:320px;margin:14px auto;padding:14px;border-radius:10px;background:#1565c0;color:#fff;text-decoration:none;font-size:18px}
+a.g{background:#fff;color:#1565c0;border:1px solid #1565c0}small{color:#555}</style></head>
+<body>
+<h2>دعوة للانضمام - محاسب المقاول</h2>
+<p id="m">جاري فتح التطبيق...</p>
+<a class="b" id="open" href="#">فتح في التطبيق</a>
+<a class="b g" href="https://github.com/Qs710/contractor-accountant-releases/releases/latest/download/contractor-accountant.apk">تحميل التطبيق (إن لم يكن مثبتاً)</a>
+<small>بعد التثبيت ارجع إلى هذه الصفحة واضغط "فتح في التطبيق".</small>
+<script>
+var c=(new URLSearchParams(location.search).get('c')||'').trim();
+var m=c.match(/^cacc-(join|org):([a-z0-9]{10,64})$/);
+if(!m){document.getElementById('m').textContent='رابط الدعوة غير صالح';document.getElementById('open').style.display='none';}
+else{
+ var k=m[1]=='org'?'o':'j';
+ var u='intent://join/'+k+'/'+m[2]+'#Intent;scheme=cacc;package=com.contractor.contractor_accountant;end';
+ document.getElementById('open').href=u;
+ if(/Android/i.test(navigator.userAgent)){location.href=u;}
+ else{document.getElementById('m').textContent='افتح هذا الرابط من جوال أندرويد مثبت عليه التطبيق';}
+}
+</script></body></html>
