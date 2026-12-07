@@ -1,10 +1,10 @@
 ﻿{
-    "version":  "1.3.1",
-    "build":  14,
+    "version":  "1.3.2",
+    "build":  15,
     "force":  true,
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
     "notes":  [
-                  "الانضمام إلى المشاريع برابط دعوة أو QR وإرسالها عبر واتساب"
+                  "تحسينات داخلية ولوحة متابعة الأدمن"
               ],
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.1/contractor-accountant.apk"
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.2/contractor-accountant.apk"
 }
