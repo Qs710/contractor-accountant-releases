@@ -1,10 +1,9 @@
 ﻿{
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.6/contractor-accountant.apk",
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.2.7/contractor-accountant.apk",
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
-    "build":  9,
-    "version":  "1.2.6",
+    "build":  10,
+    "version":  "1.2.7",
     "notes":  [
-                  "ربط الموظفين بالمشاريع: اختيار مشاريع الموظف، فلتر بالمشروع، وخيار موظفو المشروع",
-                  "قسيمة الراتب تُرسل ملف PDF عبر واتساب إلى رقم الموظف"
+                  "معاينة قبل الطباعة مع أزرار طباعة / PDF / صورة لكل أنواع الورق، وتصميم احترافي جديد لكشف حساب المشروع A4 (من اليمين لليسار)"
               ]
 }
