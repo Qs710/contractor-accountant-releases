@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.0",
-    "build":  2,
-    "zipUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.1.0/admin-1.1.0.zip",
+    "version":  "1.2.0",
+    "build":  3,
+    "zipUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.2.0/admin-1.2.0.zip",
     "notes":  [
-                  "نسخة أولى مع التحديث التلقائي"
+                  "دخول أول مرة بدون كلمة مرور عبر رابط البريد، وتعيين كلمة مرور بعد الدخول"
               ]
 }
