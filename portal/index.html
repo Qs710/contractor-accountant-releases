@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>بوابة مدير المؤسسة - محاسب المقاول</title>
+<meta name="theme-color" content="#8A4B0F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2722%27 fill=%27%238A4B0F%27/%3E%3Ctext x=%2750%27 y=%2772%27 font-size=%2760%27 text-anchor=%27middle%27 fill=%27white%27%3E%E2%96%A4%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -57,6 +59,13 @@ tr.k:hover{background:#fff4ea}
 .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 18px;padding:14px 16px;font-size:14px}
 .kv div span{color:var(--mu);font-size:12px;display:block}
 .load{padding:40px;text-align:center;color:var(--mu)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8A4B0F66;outline-offset:2px}
+select{padding:7px 10px;border:1px solid var(--bd);border-radius:10px;font:inherit;background:#fff}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;padding:12px 16px;border-bottom:1px solid var(--bd);background:#fffdfb}
+.bar label{margin:0 0 3px}.bar input[type=date]{width:auto}
+.warn{background:#fff4e0;border:1px solid #f0c987;color:#7a4b00;border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:14px}
+.upd{font-size:12px;color:var(--mu);margin:0 0 10px}
+@media(max-width:640px){main{padding:12px}nav{padding:10px 12px 0}header{padding:10px 12px}th,td{padding:8px}.card .v{font-size:20px}}
 @media print{header,nav,.back,.sec h3 button,.sec h3 input{display:none!important}}
 </style>
 </head>
@@ -73,7 +82,7 @@ tr.k:hover{background:#fff4ea}
     <button class="btn" id="go" type="submit">دخول</button>
     <button class="btn o" id="gg" type="button">الدخول بحساب Google</button>
     <button class="lnk" id="fp" type="button">نسيت كلمة المرور؟ / أول مرة؟ عيّن كلمة مرور</button>
-    <div class="err" id="er"></div>
+    <div class="err" id="er" role="alert" aria-live="polite"></div>
   </form>
 </div>
 
@@ -113,7 +122,10 @@ const ERR = {
 };
 const msg = e => ERR[e.code] || e.message || String(e);
 
-let S = null, tab = 'home', cur = null, ptab = 'entries';
+let S = null, tab = 'home', cur = null, ptab = 'entries', F = {type: '', from: '', to: ''}, idleT = null;
+const IDLE_MS = 30 * 60 * 1000;
+function touch() { clearTimeout(idleT); if (auth.currentUser) idleT = setTimeout(() => signOut(auth), IDLE_MS); }
+['click', 'keydown', 'mousemove', 'touchstart'].forEach(ev => addEventListener(ev, touch, {passive: true}));
 
 // ---------- تسجيل الدخول
 $('lf').onsubmit = async ev => {
@@ -163,17 +175,18 @@ async function load() {
       if (o2.docs.length) org = {id: o2.docs[0].id, ...o2.docs[0].data()};
     }
 
+    const failed = [];
     await Promise.all(projects.map(async p => {
       const [en, inv] = await Promise.all([
-        getDocs(collection(db, 'projects', p.id, 'entries')).catch(() => null),
+        getDocs(collection(db, 'projects', p.id, 'entries')).catch(() => { failed.push(p.name); return null; }),
         getDocs(collection(db, 'projects', p.id, 'invoices')).catch(() => null),
       ]);
       p.entries = en ? docs(en).sort((x, y) => String(y.date).localeCompare(String(x.date))) : [];
       p.invoices = inv ? docs(inv).sort((x, y) => String(y.date).localeCompare(String(x.date))) : [];
     }));
-    S = {org, projects, me, uid: u.uid};
+    S = {org, projects, me, uid: u.uid, failed, at: new Date()};
     $('orgn').textContent = org ? '— ' + org.name : '';
-    cur = null; render();
+    cur = null; F = {type: '', from: '', to: ''}; touch(); render();
   } catch (e) {
     $('main').innerHTML = '<div class="empty">تعذّر تحميل البيانات: ' + esc(msg(e)) + '</div>';
   }
@@ -190,12 +203,17 @@ function render() {
   const tabs = [['home','نظرة عامة'],['projects','المشاريع'],['staff','الموظفون']];
   $('nav').innerHTML = tabs.map(([k, n]) => `<button data-k="${k}" class="${tab === k && !cur ? 'on' : ''}">${n}</button>`).join('');
   $('nav').querySelectorAll('button').forEach(b => b.onclick = () => { tab = b.dataset.k; cur = null; render(); });
-  $('main').innerHTML = cur ? project() : tab === 'home' ? home() : tab === 'projects' ? projects() : staff();
-  $('main').querySelectorAll('[data-p]').forEach(r => r.onclick = () => { cur = S.projects.find(p => p.id === r.dataset.p); ptab = 'entries'; render(); window.scrollTo(0, 0); });
+  const banner = (S.failed.length ? `<div class="warn" role="alert">تعذّر تحميل قيود بعض المشاريع (صلاحية غير كافية): ${S.failed.map(esc).join('، ')}. الأرقام الظاهرة لها غير كاملة.</div>` : '')
+    + `<p class="upd">آخر تحديث: ${S.at.toLocaleTimeString('ar-EG')} — يُغلق الجلسة تلقائياً بعد 30 دقيقة خمول</p>`;
+  $('main').innerHTML = banner + (cur ? project() : tab === 'home' ? home() : tab === 'projects' ? projects() : staff());
+  $('main').querySelectorAll('[data-p]').forEach(r => r.onclick = () => { cur = S.projects.find(p => p.id === r.dataset.p); ptab = 'entries'; F = {type: '', from: '', to: ''}; render(); window.scrollTo(0, 0); });
   $('main').querySelectorAll('[data-pt]').forEach(b => b.onclick = () => { ptab = b.dataset.pt; render(); });
   const bk = $('main').querySelector('.back'); if (bk) bk.onclick = () => { cur = null; render(); };
   $('main').querySelectorAll('[data-q]').forEach(inp => inp.oninput = () => filter(inp));
   $('main').querySelectorAll('[data-csv]').forEach(b => b.onclick = () => csv(b));
+  $('main').querySelectorAll('[data-f]').forEach(el => el.onchange = () => { F[el.dataset.f] = el.value; render(); });
+  const clr = $('clr'); if (clr) clr.onclick = () => { F = {type: '', from: '', to: ''}; render(); };
+  $('main').querySelectorAll('[data-print]').forEach(b => b.onclick = () => window.print());
 }
 
 function filter(inp) {
@@ -265,10 +283,15 @@ function project() {
   const pts = [['entries', `القيود (${p.entries.length})`], ['invoices', `الفواتير (${p.invoices.length})`], ['members', 'الأعضاء'], ['info', 'بيانات المشروع']];
   let body = '';
   if (ptab === 'entries') {
-    body = `<div class="sec"><h3>القيود <span class="sp"></span><input data-q placeholder="بحث..."><button data-csv>تصدير CSV</button></h3>
-    ${p.entries.length ? `<div class="tw"><table><thead><tr><th>التاريخ</th><th>الفئة</th><th>البيان</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th><th>ملاحظة</th></tr></thead><tbody>
-      ${p.entries.map(e => `<tr><td class="n">${esc(e.date)}</td><td><span class="tag">${esc(TYPES[e.type] || e.type)}</span></td><td>${esc(e.name || e.person)}</td><td class="n">${num(e.qty)} ${esc(e.unit)}</td><td class="n">${num(e.price)}</td><td class="n"><b>${num(e.total)}</b></td><td>${esc(e.note)}</td></tr>`).join('')}
-      <tr><td colspan="5"><b>المجموع</b></td><td class="n"><b>${num(exp(p))}</b></td><td></td></tr></tbody></table></div>` : '<div class="empty">لا توجد قيود</div>'}</div>`;
+    const kinds = [...new Set(p.entries.map(e => e.type).filter(Boolean))];
+    const rows = p.entries.filter(e => (!F.type || e.type === F.type) && (!F.from || String(e.date) >= F.from) && (!F.to || String(e.date) <= F.to));
+    const bar = `<div class="bar"><div><label>الفئة</label><select data-f="type"><option value="">الكل</option>${kinds.map(k => `<option value="${esc(k)}" ${F.type === k ? 'selected' : ''}>${esc(TYPES[k] || k)}</option>`).join('')}</select></div>
+      <div><label>من</label><input type="date" data-f="from" value="${esc(F.from)}"></div><div><label>إلى</label><input type="date" data-f="to" value="${esc(F.to)}"></div>
+      ${F.type || F.from || F.to ? '<button class="lnk" style="width:auto;margin:0" id="clr">مسح التصفية</button>' : ''}</div>`;
+    body = `<div class="sec"><h3>القيود (${rows.length}) <span class="sp"></span><input data-q placeholder="بحث..."><button data-csv>تصدير CSV</button><button data-print>طباعة</button></h3>${bar}
+    ${rows.length ? `<div class="tw"><table><thead><tr><th>التاريخ</th><th>الفئة</th><th>البيان</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th><th>ملاحظة</th></tr></thead><tbody>
+      ${rows.map(e => `<tr><td class="n">${esc(e.date)}</td><td><span class="tag">${esc(TYPES[e.type] || e.type)}</span></td><td>${esc(e.name || e.person)}</td><td class="n">${num(e.qty)} ${esc(e.unit)}</td><td class="n">${num(e.price)}</td><td class="n"><b>${num(e.total)}</b></td><td>${esc(e.note)}</td></tr>`).join('')}
+      <tr><td colspan="5"><b>المجموع${F.type || F.from || F.to ? ' (بعد التصفية)' : ''}</b></td><td class="n"><b>${num(sum(rows, e => e.total))}</b></td><td></td></tr></tbody></table></div>` : '<div class="empty">لا توجد قيود مطابقة</div>'}</div>`;
   } else if (ptab === 'invoices') {
     body = `<div class="sec"><h3>الفواتير <span class="sp"></span><input data-q placeholder="بحث..."><button data-csv>تصدير CSV</button></h3>
     ${p.invoices.length ? `<div class="tw"><table><thead><tr><th>الرقم</th><th>التاريخ</th><th>العميل</th><th>العنوان</th><th>الخصم</th><th>الإجمالي</th><th>الحالة</th></tr></thead><tbody>

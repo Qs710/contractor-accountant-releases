@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطط اشتراك الشركات - محاسب المقاول</title>
+<meta name="theme-color" content="#8A4B0F">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#8A4B0F;--pd:#6b3a0b;--pl:#FBEBD9;--bg:#FFF8F3;--bd:#E8D6C4;--tx:#2b1d10;--mu:#7a6a5a;--ok:#2e7d32}
+*{box-sizing:border-box}
+body{margin:0;font-family:Cairo,Tahoma,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+.hero{background:linear-gradient(135deg,#8A4B0F,#b8691d);color:#fff;text-align:center;padding:54px 20px 90px}
+.hero h1{margin:0 0 10px;font-size:clamp(26px,5vw,40px);font-weight:800}
+.hero p{margin:0 auto;max-width:640px;opacity:.92;font-size:17px}
+.tog{display:inline-flex;background:#ffffff26;border-radius:30px;padding:4px;margin-top:26px}
+.tog button{border:0;background:none;color:#fff;font:inherit;font-weight:600;padding:8px 22px;border-radius:26px;cursor:pointer}
+.tog button.on{background:#fff;color:var(--p)}
+.tog small{background:#ffd54f;color:#5b4300;border-radius:10px;padding:0 7px;margin-right:6px;font-size:11px}
+.wrap{max-width:1180px;margin:-56px auto 0;padding:0 16px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--bd);border-radius:20px;padding:26px 22px;display:flex;flex-direction:column;position:relative;box-shadow:0 8px 28px #8a4b0f14}
+.plan.top{border:2px solid var(--p);transform:translateY(-10px);box-shadow:0 14px 38px #8a4b0f2e}
+.badge{position:absolute;top:-13px;right:50%;transform:translateX(50%);background:var(--p);color:#fff;font-size:12px;font-weight:700;padding:3px 14px;border-radius:14px;white-space:nowrap}
+.plan h2{margin:0;font-size:21px}
+.plan .d{color:var(--mu);font-size:14px;min-height:44px;margin:4px 0 12px}
+.price{font-size:38px;font-weight:800;color:var(--p);line-height:1}
+.price small{font-size:14px;color:var(--mu);font-weight:600}
+.sub{font-size:12px;color:var(--mu);margin:4px 0 16px;min-height:18px}
+ul{list-style:none;margin:0 0 20px;padding:0;flex:1}
+li{padding:6px 0 6px 0;font-size:14.5px;display:flex;gap:8px;align-items:flex-start}
+li::before{content:"✓";color:var(--ok);font-weight:800;flex:none}
+li.no{color:#a89a8c}li.no::before{content:"–";color:#c4b6a8}
+.cta{display:block;text-align:center;text-decoration:none;font:inherit;font-weight:700;padding:12px;border-radius:26px;border:2px solid var(--p);color:var(--p);background:#fff}
+.plan.top .cta,.cta.f{background:var(--p);color:#fff}
+.cta:hover{filter:brightness(.95)}
+h3{text-align:center;font-size:24px;margin:54px 0 18px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--bd);border-radius:14px;overflow:hidden;font-size:14.5px}
+th,td{padding:11px 14px;border-top:1px solid var(--bd);text-align:center}
+th:first-child,td:first-child{text-align:right}
+thead th{background:var(--pl);border-top:0}
+.tw{overflow-x:auto;border-radius:14px}
+.faq{max-width:760px;margin:0 auto}
+details{background:#fff;border:1px solid var(--bd);border-radius:12px;margin-bottom:10px;padding:12px 16px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--mu)}
+.note{text-align:center;color:var(--mu);font-size:13px;margin-top:28px}
+:focus-visible{outline:3px solid #8A4B0F66;outline-offset:2px}
+</style>
+</head>
+<body>
+<section class="hero">
+  <h1>اختر الخطة المناسبة لشركتك</h1>
+  <p>أدِر مشاريعك وفريقك ومصاريفك وفواتيرك، وتابع كل شيء من الجوال ومن متصفح الكمبيوتر.</p>
+  <div class="tog" role="group" aria-label="مدة الاشتراك">
+    <button id="m" class="on" type="button">شهري</button>
+    <button id="y" type="button">سنوي <small>شهران مجاناً</small></button>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="grid" id="plans"></div>
+
+  <h3>مقارنة تفصيلية</h3>
+  <div class="tw"><table>
+    <thead><tr><th>الميزة</th><th>الأفراد</th><th>أساسي</th><th>احترافي</th><th>مؤسسي</th></tr></thead>
+    <tbody>
+      <tr><td>المشاريع النشطة</td><td>غير محدود (محلي)</td><td>5</td><td>25</td><td>غير محدود</td></tr>
+      <tr><td>الموظفون / أعضاء الفريق</td><td>—</td><td>3</td><td>15</td><td>غير محدود</td></tr>
+      <tr><td>القيود والفواتير والطباعة</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>المزامنة السحابية بين الأجهزة</td><td>—</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>دعوة الموظفين بـ QR / واتساب</td><td>—</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>بوابة الويب للمدير</td><td>—</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>أدوار وصلاحيات (محرّر / مشاهد)</td><td>—</td><td>—</td><td>✓</td><td>✓</td></tr>
+      <tr><td>الموارد البشرية والرواتب</td><td>—</td><td>—</td><td>✓</td><td>✓</td></tr>
+      <tr><td>تصدير CSV وسجل التعديلات</td><td>—</td><td>—</td><td>✓</td><td>✓</td></tr>
+      <tr><td>الدعم الفني</td><td>—</td><td>واتساب</td><td>أولوية</td><td>مخصّص</td></tr>
+      <tr><td>إعداد وتدريب الفريق</td><td>—</td><td>—</td><td>—</td><td>✓</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>أسئلة شائعة</h3>
+  <div class="faq">
+    <details><summary>كيف أشترك؟</summary><p>اضغط "اطلب الاشتراك" فتفتح رسالة واتساب جاهزة إلينا. نؤكد معك الخطة وطريقة الدفع ثم نفعّل حسابك، وعادة يتم ذلك خلال يوم عمل.</p></details>
+    <details><summary>هل يمكنني الترقية أو التخفيض لاحقاً؟</summary><p>نعم، تنتقل بين الخطط في أي وقت ويُحتسب الفرق عند التجديد.</p></details>
+    <details><summary>ماذا يحدث لبياناتي إذا انتهى الاشتراك؟</summary><p>تبقى بياناتك محفوظة ويمكنك تصديرها. تتوقف فقط ميزات الفريق والبوابة حتى التجديد.</p></details>
+    <details><summary>هل بياناتي آمنة؟</summary><p>نعم، تُحفظ في حسابك على Firebase، ولا يصل إليها إلا أنت وفريقك حسب الصلاحيات، وتحميها قواعد وصول صارمة.</p></details>
+    <details><summary>هل يوجد استرجاع للمبلغ؟</summary><p>نعم، خلال 14 يوماً من أول اشتراك إن لم تناسبك الخدمة.</p></details>
+  </div>
+  <p class="note">الأسعار بالدينار الأردني، وهي أسعار مقترحة قابلة للتعديل.</p>
+</div>
+
+<script>
+const WA = '962798512071';
+const PLANS = [
+  {k:'basic', n:'أساسي', d:'للمقاول الصغير الذي يبدأ بفريق قليل.', m:19, y:190,
+   f:['حتى 5 مشاريع نشطة','حتى 3 موظفين','مزامنة سحابية بين الأجهزة','دعوة الموظفين بـ QR / واتساب','بوابة ويب للمدير (قراءة)','دعم عبر واتساب'],
+   x:['أدوار وصلاحيات','الموارد البشرية والرواتب']},
+  {k:'pro', n:'احترافي', d:'للشركات النامية التي تحتاج تحكماً كاملاً.', m:49, y:490, top:true,
+   f:['حتى 25 مشروعاً','حتى 15 موظفاً','أدوار وصلاحيات (محرّر / مشاهد)','الموارد البشرية والرواتب','تصدير CSV وسجل التعديلات','بوابة الويب كاملة','دعم ذو أولوية'], x:[]},
+  {k:'ent', n:'مؤسسي', d:'للشركات الكبيرة والاحتياجات الخاصة.', m:99, y:990, from:true,
+   f:['مشاريع وموظفون بلا حدود','كل ميزات الخطة الاحترافية','إعداد وتدريب الفريق','تخصيص التقارير والطباعة','مدير حساب ودعم مخصّص'], x:[]},
+];
+let yearly = false;
+const money = n => n.toLocaleString('en-US');
+function wa(p) {
+  const t = `مرحباً، أرغب بالاشتراك في خطة الشركات "${p.n}" (${yearly ? 'سنوي' : 'شهري'}) في تطبيق محاسب المقاول.\nاسم الشركة: \nرقم الهاتف: `;
+  return `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+}
+function draw() {
+  document.getElementById('plans').innerHTML = PLANS.map(p => {
+    const price = yearly ? p.y : p.m;
+    return `<article class="plan ${p.top ? 'top' : ''}">${p.top ? '<span class="badge">الأكثر طلباً</span>' : ''}
+      <h2>${p.n}</h2><div class="d">${p.d}</div>
+      <div class="price">${p.from ? '<small>ابتداءً من </small>' : ''}${money(price)} <small>د.أ / ${yearly ? 'سنة' : 'شهر'}</small></div>
+      <div class="sub">${yearly ? `بدل ${money(p.m * 12)} — وفّر ${money(p.m * 12 - p.y)} د.أ` : 'يُجدَّد شهرياً، ألغِ متى شئت'}</div>
+      <ul>${p.f.map(x => `<li>${x}</li>`).join('')}${p.x.map(x => `<li class="no">${x}</li>`).join('')}</ul>
+      <a class="cta" href="${wa(p)}" target="_blank" rel="noopener">اطلب الاشتراك</a></article>`;
+  }).join('');
+}
+document.getElementById('m').onclick = () => { yearly = false; m.classList.add('on'); y.classList.remove('on'); draw(); };
+document.getElementById('y').onclick = () => { yearly = true; y.classList.add('on'); m.classList.remove('on'); draw(); };
+draw();
+</script>
+</body>
+</html>
