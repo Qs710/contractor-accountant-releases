@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بوابة مدير المؤسسة - محاسب المقاول</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#8A4B0F;--pl:#FBEBD9;--bg:#FFF8F3;--bd:#E8D6C4;--tx:#2b1d10;--mu:#7a6a5a;--ok:#2e7d32;--bad:#c62828}
+*{box-sizing:border-box}
+body{margin:0;font-family:Cairo,Tahoma,sans-serif;background:var(--bg);color:var(--tx)}
+button{font-family:inherit;cursor:pointer}
+.hide{display:none!important}
+#login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.box{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:28px;width:100%;max-width:380px;box-shadow:0 6px 24px #8a4b0f14}
+.box h1{font-size:21px;margin:8px 0 18px;text-align:center}
+.logo{width:64px;height:64px;border-radius:16px;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;margin:0 auto}
+label{display:block;font-size:13px;color:var(--mu);margin:10px 0 4px}
+input{width:100%;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;font:inherit;background:#fff}
+input[dir=ltr]{text-align:left}
+.btn{width:100%;padding:11px;border:0;border-radius:24px;background:var(--p);color:#fff;font-size:15px;font-weight:600;margin-top:16px}
+.btn.o{background:#fff;color:var(--p);border:1px solid var(--p);margin-top:8px}
+.btn:disabled{opacity:.6}
+.lnk{background:none;border:0;color:var(--p);font-size:13px;margin-top:10px;width:100%}
+.err{color:var(--bad);font-size:13px;margin-top:10px;text-align:center;min-height:18px}
+header{background:var(--p);color:#fff;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header b{font-size:17px}
+header .sp{flex:1}
+header span{font-size:13px;opacity:.9}
+header button{background:#ffffff26;color:#fff;border:0;border-radius:18px;padding:6px 14px;font-size:13px}
+nav{display:flex;gap:6px;padding:12px 20px 0;flex-wrap:wrap}
+nav button{background:#fff;border:1px solid var(--bd);border-radius:18px;padding:7px 16px;font-size:14px;color:var(--tx)}
+nav button.on{background:var(--pl);border-color:var(--p);color:var(--p);font-weight:700}
+main{padding:16px 20px 40px;max-width:1200px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:18px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px 16px}
+.card .l{font-size:13px;color:var(--mu)}
+.card .v{font-size:24px;font-weight:700;margin-top:4px}
+.card .v.s{font-size:19px}
+.sec{background:#fff;border:1px solid var(--bd);border-radius:14px;margin-bottom:18px;overflow:hidden}
+.sec h3{margin:0;padding:12px 16px;font-size:15px;background:var(--pl);display:flex;align-items:center;gap:10px}
+.sec h3 .sp{flex:1}
+.sec h3 input{max-width:240px;padding:6px 10px;font-size:13px}
+.sec h3 button{background:var(--p);color:#fff;border:0;border-radius:14px;padding:5px 12px;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 12px;text-align:right;border-top:1px solid var(--bd);vertical-align:top}
+th{background:#fffaf5;color:var(--mu);font-weight:600;font-size:13px;position:sticky;top:0}
+tr.k{cursor:pointer}
+tr.k:hover{background:#fff4ea}
+.tw{overflow:auto;max-height:560px}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;border-radius:10px;padding:1px 9px;font-size:12px;background:var(--pl);color:var(--p)}
+.tag.ok{background:#e3f4e4;color:var(--ok)}.tag.bad{background:#fde5e5;color:var(--bad)}
+.back{background:none;border:0;color:var(--p);font-size:14px;padding:0;margin-bottom:10px}
+.empty{padding:22px;text-align:center;color:var(--mu)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 18px;padding:14px 16px;font-size:14px}
+.kv div span{color:var(--mu);font-size:12px;display:block}
+.load{padding:40px;text-align:center;color:var(--mu)}
+@media print{header,nav,.back,.sec h3 button,.sec h3 input{display:none!important}}
+</style>
+</head>
+<body>
+
+<div id="login">
+  <form class="box" id="lf">
+    <div class="logo">▤</div>
+    <h1>بوابة مدير المؤسسة</h1>
+    <label>البريد الإلكتروني</label>
+    <input id="em" type="email" dir="ltr" autocomplete="username" required>
+    <label>كلمة المرور</label>
+    <input id="pw" type="password" dir="ltr" autocomplete="current-password" required>
+    <button class="btn" id="go" type="submit">دخول</button>
+    <button class="btn o" id="gg" type="button">الدخول بحساب Google</button>
+    <button class="lnk" id="fp" type="button">نسيت كلمة المرور؟ / أول مرة؟ عيّن كلمة مرور</button>
+    <div class="err" id="er"></div>
+  </form>
+</div>
+
+<div id="app" class="hide">
+  <header>
+    <b>محاسب المقاول</b><span id="orgn"></span><div class="sp"></div>
+    <span id="who" dir="ltr"></span>
+    <button id="rf">تحديث</button>
+    <button id="lo">خروج</button>
+  </header>
+  <nav id="nav"></nav>
+  <main id="main"></main>
+</div>
+
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+import {getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged, sendPasswordResetEmail, GoogleAuthProvider, signInWithPopup}
+  from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
+import {getFirestore, collection, query, where, getDocs} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
+
+const app = initializeApp({
+  apiKey: 'AIzaSyDKNFcp2uM4aJYp_OYmfaKYGO5rCdiI52U',
+  authDomain: 'contractor-accountant.firebaseapp.com',
+  projectId: 'contractor-accountant',
+});
+const auth = getAuth(app), db = getFirestore(app);
+const $ = id => document.getElementById(id);
+const TYPES = {wage:'أجور عمال', material:'مواد', haul:'نقلات', machine:'آليات', other:'مصاريف أخرى'};
+const ROLES = {manager:'مدير', editor:'محرّر', viewer:'مشاهد', staff:'موظف'};
+const num = v => (Number(v) || 0).toLocaleString('en-US', {maximumFractionDigits: 2});
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ERR = {
+  'auth/invalid-credential':'البريد أو كلمة المرور غير صحيحة', 'auth/wrong-password':'كلمة المرور غير صحيحة',
+  'auth/user-not-found':'لا يوجد حساب بهذا البريد', 'auth/too-many-requests':'محاولات كثيرة، حاول لاحقاً',
+  'auth/invalid-email':'بريد غير صالح', 'auth/popup-closed-by-user':'أُغلقت نافذة Google',
+  'auth/unauthorized-domain':'هذا الموقع غير مصرّح له في Firebase', 'auth/network-request-failed':'تعذّر الاتصال بالشبكة',
+};
+const msg = e => ERR[e.code] || e.message || String(e);
+
+let S = null, tab = 'home', cur = null, ptab = 'entries';
+
+// ---------- تسجيل الدخول
+$('lf').onsubmit = async ev => {
+  ev.preventDefault(); $('er').textContent = ''; $('go').disabled = true;
+  try { await signInWithEmailAndPassword(auth, $('em').value.trim(), $('pw').value); }
+  catch (e) { $('er').textContent = msg(e); }
+  $('go').disabled = false;
+};
+$('gg').onclick = async () => {
+  $('er').textContent = '';
+  try { await signInWithPopup(auth, new GoogleAuthProvider()); } catch (e) { $('er').textContent = msg(e); }
+};
+$('fp').onclick = async () => {
+  const e = $('em').value.trim();
+  if (!e) { $('er').textContent = 'اكتب بريدك أولاً'; return; }
+  try { await sendPasswordResetEmail(auth, e); $('er').style.color = '#2e7d32'; $('er').textContent = 'أُرسل رابط تعيين كلمة المرور إلى بريدك'; }
+  catch (x) { $('er').style.color = ''; $('er').textContent = msg(x); }
+};
+$('lo').onclick = () => signOut(auth);
+$('rf').onclick = () => load();
+onAuthStateChanged(auth, u => {
+  $('login').classList.toggle('hide', !!u);
+  $('app').classList.toggle('hide', !u);
+  if (u) { $('who').textContent = u.email; load(); } else { S = null; }
+});
+
+// ---------- البيانات
+const docs = snap => snap.docs.map(d => ({id: d.id, ...d.data()})).filter(d => d.deleted !== true);
+
+async function load() {
+  $('main').innerHTML = '<div class="load">جاري تحميل البيانات...</div>';
+  $('nav').innerHTML = '';
+  try {
+    const u = auth.currentUser, me = (u.email || '').toLowerCase();
+    const qs = [getDocs(query(collection(db, 'projects'), where('ownerUid', '==', u.uid))),
+                getDocs(query(collection(db, 'projects'), where('memberEmails', 'array-contains', me)))];
+    const [a, b] = await Promise.all(qs);
+    const map = new Map();
+    for (const p of [...docs(a), ...docs(b)]) map.set(p.id, p);
+    const projects = [...map.values()].sort((x, y) => String(x.name).localeCompare(String(y.name), 'ar'));
+
+    let org = null;
+    const o1 = await getDocs(query(collection(db, 'orgs'), where('ownerUid', '==', u.uid)));
+    if (o1.docs.length) org = {id: o1.docs[0].id, ...o1.docs[0].data()};
+    else {
+      const o2 = await getDocs(query(collection(db, 'orgs'), where('memberEmails', 'array-contains', me)));
+      if (o2.docs.length) org = {id: o2.docs[0].id, ...o2.docs[0].data()};
+    }
+
+    await Promise.all(projects.map(async p => {
+      const [en, inv] = await Promise.all([
+        getDocs(collection(db, 'projects', p.id, 'entries')).catch(() => null),
+        getDocs(collection(db, 'projects', p.id, 'invoices')).catch(() => null),
+      ]);
+      p.entries = en ? docs(en).sort((x, y) => String(y.date).localeCompare(String(x.date))) : [];
+      p.invoices = inv ? docs(inv).sort((x, y) => String(y.date).localeCompare(String(x.date))) : [];
+    }));
+    S = {org, projects, me, uid: u.uid};
+    $('orgn').textContent = org ? '— ' + org.name : '';
+    cur = null; render();
+  } catch (e) {
+    $('main').innerHTML = '<div class="empty">تعذّر تحميل البيانات: ' + esc(msg(e)) + '</div>';
+  }
+}
+
+const sum = (a, f) => a.reduce((s, x) => s + (Number(f(x)) || 0), 0);
+const exp = p => sum(p.entries, e => e.total);
+const billed = p => sum(p.invoices, i => i.total);
+const paid = p => sum(p.invoices.filter(i => Number(i.paid) === 1), i => i.total);
+
+// ---------- العرض
+function render() {
+  if (!S) return;
+  const tabs = [['home','نظرة عامة'],['projects','المشاريع'],['staff','الموظفون']];
+  $('nav').innerHTML = tabs.map(([k, n]) => `<button data-k="${k}" class="${tab === k && !cur ? 'on' : ''}">${n}</button>`).join('');
+  $('nav').querySelectorAll('button').forEach(b => b.onclick = () => { tab = b.dataset.k; cur = null; render(); });
+  $('main').innerHTML = cur ? project() : tab === 'home' ? home() : tab === 'projects' ? projects() : staff();
+  $('main').querySelectorAll('[data-p]').forEach(r => r.onclick = () => { cur = S.projects.find(p => p.id === r.dataset.p); ptab = 'entries'; render(); window.scrollTo(0, 0); });
+  $('main').querySelectorAll('[data-pt]').forEach(b => b.onclick = () => { ptab = b.dataset.pt; render(); });
+  const bk = $('main').querySelector('.back'); if (bk) bk.onclick = () => { cur = null; render(); };
+  $('main').querySelectorAll('[data-q]').forEach(inp => inp.oninput = () => filter(inp));
+  $('main').querySelectorAll('[data-csv]').forEach(b => b.onclick = () => csv(b));
+}
+
+function filter(inp) {
+  const t = inp.value.trim().toLowerCase();
+  inp.closest('.sec').querySelectorAll('tbody tr').forEach(tr => tr.classList.toggle('hide', t && !tr.textContent.toLowerCase().includes(t)));
+}
+
+function csv(b) {
+  const t = b.closest('.sec').querySelector('table'); if (!t) return;
+  const rows = [...t.querySelectorAll('tr')].filter(r => !r.classList.contains('hide'))
+    .map(r => [...r.children].map(c => '"' + c.textContent.trim().replace(/"/g, '""') + '"').join(','));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['﻿' + rows.join('\n')], {type: 'text/csv;charset=utf-8'}));
+  a.download = 'export.csv'; a.click();
+}
+
+function home() {
+  const P = S.projects;
+  const totalExp = sum(P, exp), totalBill = sum(P, billed), totalPaid = sum(P, paid);
+  const byType = {};
+  P.forEach(p => p.entries.forEach(e => { const k = TYPES[e.type] || e.type || 'أخرى'; byType[k] = (byType[k] || 0) + (Number(e.total) || 0); }));
+  const types = Object.entries(byType).sort((a, b) => b[1] - a[1]);
+  return `
+  <div class="grid">
+    <div class="card"><div class="l">المشاريع</div><div class="v">${P.length}</div></div>
+    <div class="card"><div class="l">إجمالي المصاريف</div><div class="v s n">${num(totalExp)}</div></div>
+    <div class="card"><div class="l">إجمالي الفواتير</div><div class="v s n">${num(totalBill)}</div></div>
+    <div class="card"><div class="l">المحصّل</div><div class="v s n" style="color:var(--ok)">${num(totalPaid)}</div></div>
+    <div class="card"><div class="l">غير محصّل</div><div class="v s n" style="color:var(--bad)">${num(totalBill - totalPaid)}</div></div>
+    <div class="card"><div class="l">الفرق (فواتير − مصاريف)</div><div class="v s n">${num(totalBill - totalExp)}</div></div>
+  </div>
+  <div class="sec"><h3>المصاريف حسب الفئة</h3>
+    ${types.length ? `<table><tbody>${types.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${num(v)}</td><td class="n">${totalExp ? Math.round(v / totalExp * 100) : 0}%</td></tr>`).join('')}</tbody></table>` : '<div class="empty">لا توجد قيود</div>'}
+  </div>
+  <div class="sec"><h3>المشاريع</h3>${projTable()}</div>`;
+}
+
+function projTable() {
+  if (!S.projects.length) return '<div class="empty">لا توجد مشاريع مرتبطة بهذا الحساب</div>';
+  return `<div class="tw"><table><thead><tr><th>المشروع</th><th>العميل</th><th>المصاريف</th><th>الفواتير</th><th>المحصّل</th><th>الأعضاء</th></tr></thead><tbody>
+  ${S.projects.map(p => `<tr class="k" data-p="${esc(p.id)}"><td><b>${esc(p.name)}</b></td><td>${esc(p.client)}</td><td class="n">${num(exp(p))}</td><td class="n">${num(billed(p))}</td><td class="n">${num(paid(p))}</td><td>${Object.keys(p.roles || {}).length}</td></tr>`).join('')}
+  </tbody></table></div>`;
+}
+
+function projects() {
+  return `<div class="sec"><h3>المشاريع (${S.projects.length}) <span class="sp"></span><input data-q placeholder="بحث..."><button data-csv>تصدير CSV</button></h3>${projTable()}</div>`;
+}
+
+function staff() {
+  const o = S.org;
+  if (!o) return '<div class="empty">لا توجد مؤسسة مرتبطة بهذا الحساب</div>';
+  const m = o.members || {};
+  const emails = o.memberEmails || [];
+  return `<div class="grid"><div class="card"><div class="l">المؤسسة</div><div class="v s">${esc(o.name)}</div></div>
+    <div class="card"><div class="l">المدير</div><div class="v s" dir="ltr" style="font-size:15px">${esc(o.ownerEmail)}</div></div>
+    <div class="card"><div class="l">عدد الموظفين</div><div class="v">${emails.length}</div></div></div>
+  <div class="sec"><h3>الموظفون <span class="sp"></span><input data-q placeholder="بحث..."><button data-csv>تصدير CSV</button></h3>
+  ${emails.length ? `<table><thead><tr><th>الاسم</th><th>البريد</th><th>مشاريعه</th></tr></thead><tbody>
+    ${emails.map(e => { const n = (m[e] && m[e].name) || '';
+      const ps = S.projects.filter(p => (p.roles || {})[e]).map(p => esc(p.name)).join('، ');
+      return `<tr><td>${esc(n)}</td><td dir="ltr" style="text-align:right">${esc(e)}</td><td>${ps || '—'}</td></tr>`; }).join('')}
+  </tbody></table>` : '<div class="empty">لا يوجد موظفون</div>'}</div>`;
+}
+
+function project() {
+  const p = cur;
+  const pts = [['entries', `القيود (${p.entries.length})`], ['invoices', `الفواتير (${p.invoices.length})`], ['members', 'الأعضاء'], ['info', 'بيانات المشروع']];
+  let body = '';
+  if (ptab === 'entries') {
+    body = `<div class="sec"><h3>القيود <span class="sp"></span><input data-q placeholder="بحث..."><button data-csv>تصدير CSV</button></h3>
+    ${p.entries.length ? `<div class="tw"><table><thead><tr><th>التاريخ</th><th>الفئة</th><th>البيان</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th><th>ملاحظة</th></tr></thead><tbody>
+      ${p.entries.map(e => `<tr><td class="n">${esc(e.date)}</td><td><span class="tag">${esc(TYPES[e.type] || e.type)}</span></td><td>${esc(e.name || e.person)}</td><td class="n">${num(e.qty)} ${esc(e.unit)}</td><td class="n">${num(e.price)}</td><td class="n"><b>${num(e.total)}</b></td><td>${esc(e.note)}</td></tr>`).join('')}
+      <tr><td colspan="5"><b>المجموع</b></td><td class="n"><b>${num(exp(p))}</b></td><td></td></tr></tbody></table></div>` : '<div class="empty">لا توجد قيود</div>'}</div>`;
+  } else if (ptab === 'invoices') {
+    body = `<div class="sec"><h3>الفواتير <span class="sp"></span><input data-q placeholder="بحث..."><button data-csv>تصدير CSV</button></h3>
+    ${p.invoices.length ? `<div class="tw"><table><thead><tr><th>الرقم</th><th>التاريخ</th><th>العميل</th><th>العنوان</th><th>الخصم</th><th>الإجمالي</th><th>الحالة</th></tr></thead><tbody>
+      ${p.invoices.map(i => `<tr><td>${esc(i.number)}</td><td class="n">${esc(i.date)}</td><td>${esc(i.client)}</td><td>${esc(i.title)}</td><td class="n">${num(i.discount)}</td><td class="n"><b>${num(i.total)}</b></td><td><span class="tag ${Number(i.paid) === 1 ? 'ok' : 'bad'}">${Number(i.paid) === 1 ? 'مدفوعة' : 'غير مدفوعة'}</span></td></tr>`).join('')}
+      </tbody></table></div>` : '<div class="empty">لا توجد فواتير</div>'}</div>`;
+  } else if (ptab === 'members') {
+    const r = Object.entries(p.roles || {});
+    body = `<div class="sec"><h3>الأعضاء</h3>${r.length ? `<table><thead><tr><th>البريد</th><th>الدور</th></tr></thead><tbody>
+      ${r.map(([e, ro]) => `<tr><td dir="ltr" style="text-align:right">${esc(e)}</td><td>${esc(ROLES[ro] || ro)}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">لا يوجد أعضاء</div>'}</div>`;
+  } else {
+    body = `<div class="sec"><h3>بيانات المشروع</h3><div class="kv">
+      <div><span>العميل</span>${esc(p.client) || '—'}</div><div><span>الهاتف</span>${esc(p.phone) || '—'}</div>
+      <div><span>قيمة العطاء</span>${p.tender_value ? num(p.tender_value) : '—'}</div><div><span>مدة العطاء (يوم)</span>${esc(p.tender_days) || '—'}</div>
+      <div><span>تاريخ البدء</span>${esc(p.start_date) || '—'}</div><div><span>المالك</span><bdi dir="ltr">${esc(p.ownerEmail) || '—'}</bdi></div>
+      <div style="grid-column:1/-1"><span>ملاحظات</span>${esc(p.note) || '—'}</div></div></div>`;
+  }
+  return `<button class="back">← كل المشاريع</button>
+  <h2 style="margin:0 0 12px">${esc(p.name)}</h2>
+  <div class="grid">
+    <div class="card"><div class="l">المصاريف</div><div class="v s n">${num(exp(p))}</div></div>
+    <div class="card"><div class="l">الفواتير</div><div class="v s n">${num(billed(p))}</div></div>
+    <div class="card"><div class="l">المحصّل</div><div class="v s n" style="color:var(--ok)">${num(paid(p))}</div></div>
+    <div class="card"><div class="l">غير محصّل</div><div class="v s n" style="color:var(--bad)">${num(billed(p) - paid(p))}</div></div>
+  </div>
+  <nav style="padding:0 0 12px">${pts.map(([k, n]) => `<button data-pt="${k}" class="${ptab === k ? 'on' : ''}">${n}</button>`).join('')}</nav>${body}`;
+}
+</script>
+</body>
+</html>
