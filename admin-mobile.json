@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.2",
-    "build":  7,
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.2/contractor-admin-mobile.apk",
+    "version":  "1.3.4",
+    "build":  9,
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.4/contractor-admin-mobile.apk",
     "notes":  [
-                  "التحديث السحابي، وإصلاح رابط تحميل تطبيق الشركات"
+                  "الموافقة ترسل كود التفعيل، ودعم تعبئة Bitwarden"
               ]
 }
