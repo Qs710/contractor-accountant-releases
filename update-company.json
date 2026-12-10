@@ -1,10 +1,13 @@
 ﻿{
-    "version":  "1.3.3",
-    "build":  16,
+    "version":  "1.3.4",
+    "build":  17,
     "force":  true,
     "shareUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
     "notes":  [
-                  "الإصدار الأول من نسخة الشركات"
+                  "شؤون الموظفين: إضافة موظف برقم وكلمة مرور وكود شركة مختصر",
+                  "دخول الموظف بكود الشركة ورقمه وكلمة المرور مع تذكر تسجيل الدخول",
+                  "الاشتراك والترقية من داخل التطبيق",
+                  "تحسينات متفرقة"
               ],
     "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk"
 }
