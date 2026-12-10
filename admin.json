@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.2",
-    "build":  8,
-    "zipUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.2/admin-1.5.2.zip",
+    "version":  "1.5.3",
+    "build":  9,
+    "zipUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.3/admin-1.5.3.zip",
     "notes":  [
-                  "إصلاح رقم التسجيل في الطلبات المتكررة"
+                  "أكواد التفعيل ونشر الخطط مثل أدمن الهاتف"
               ]
 }
