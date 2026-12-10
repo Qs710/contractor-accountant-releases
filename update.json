@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.6",
-    "build":  19,
+    "version":  "1.3.7",
+    "build":  20,
     "force":  true,
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
     "notes":  [
-                  "مفتاح الدولة بجانب رقم الهاتف"
+                  "تعبئة المشروع الجديد آلياً من وثيقة العطاء وجدول الكميات بالذكاء الاصطناعي"
               ],
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.6/contractor-accountant.apk"
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.7/contractor-accountant.apk"
 }
