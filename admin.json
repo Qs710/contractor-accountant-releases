@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.0",
-    "build":  6,
-    "zipUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.0/admin-1.5.0.zip",
+    "version":  "1.5.1",
+    "build":  7,
+    "zipUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.1/admin-1.5.1.zip",
     "notes":  [
-                  "Subscriptions, payments, invoices, plan requests, revenue stats, 2FA"
+                  "إصلاح التحديث التلقائي وعرض البيانات عند فتح البرنامج"
               ]
 }
