@@ -1,10 +1,10 @@
-﻿{
-    "version":  "1.3.2",
-    "build":  15,
+{
+    "version":  "1.3.5",
+    "build":  18,
     "force":  true,
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
     "notes":  [
-                  "تحسينات داخلية ولوحة متابعة الأدمن"
+                  "إصلاح إرسال طلب نسخة الشركات أكثر من مرة"
               ],
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.2/contractor-accountant.apk"
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.5/contractor-accountant.apk"
 }
