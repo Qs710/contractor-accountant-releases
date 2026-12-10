@@ -1,0 +1,10 @@
+﻿{
+    "version":  "1.3.3",
+    "build":  16,
+    "force":  true,
+    "shareUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
+    "notes":  [
+                  "الإصدار الأول من نسخة الشركات"
+              ],
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk"
+}
