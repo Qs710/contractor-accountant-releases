@@ -1,12 +1,10 @@
 {
-    "version":  "1.3.6",
-    "build":  19,
+    "version":  "1.3.7",
+    "build":  20,
     "force":  true,
     "shareUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
     "notes":  [
-                  "مفتاح الدولة بجانب رقم الهاتف",
-                  "خلاصة جدول الكميات تُضاف إلى معلومات العطاء",
-                  "الاشتراكات: تجربة 14 يوماً، وميزات حسب الخطة"
+                  "تعبئة المشروع الجديد آلياً من وثيقة العطاء وجدول الكميات بالذكاء الاصطناعي"
               ],
     "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk"
 }
