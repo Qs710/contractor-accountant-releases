@@ -1,11 +1,11 @@
 {
-  "version": "1.3.15",
-  "build": 28,
+  "version": "1.3.16",
+  "build": 29,
   "force": true,
   "shareUrl": "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
   "notes": [
-    "خيار منع لقطات الشاشة للموظفين وللأجهزة بقرار الإدارة"
+    "رسالة المتبقي ونافذة الترقية في تطبيق الأفراد، وحدود شهرية لكل اشتراك في تطبيق الشركات"
   ],
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.15/contractor-accountant.apk",
-  "sha256": "d7c8732e9f49e6e207988ce938dc419ff335bd1f95c5c6fb6d6b3588f16611d7"
+  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.16/contractor-accountant.apk",
+  "sha256": "0faf13f8c375ccf0b9e3f2a7a0b725801f454377ce56de0c24e653c0e59a5988"
 }
