@@ -1,9 +1,9 @@
 {
-  "version": "1.3.11",
-  "build": 16,
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.11/contractor-admin-mobile.apk",
+  "version": "1.3.12",
+  "build": 17,
+  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.12/contractor-admin-mobile.apk",
   "notes": [
-    "التحكم بمنع لقطات الشاشة للشركات والأجهزة"
+    "صفحة حدود الاشتراكات للشركات، وقائمة مضغوطة وأسعار الاشتراك في صفحة الأفراد"
   ],
-  "sha256": "8bc1f20b400264f5aa455faaab28079ce75e25fdaa597675b131ce5cd6fcb011"
+  "sha256": "7f129d40363adeae83536a9f9ac7758cab27787c78cb9190f4e54683315f4326"
 }
