@@ -1,9 +1,10 @@
 {
-    "version":  "1.5.4",
-    "build":  10,
-    "zipUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.4/admin-1.5.4.zip",
-    "notes":  [
-                  "خدمات كل شركة على شكل مربعات",
-                  "لا موافقة دون تحديد نوع الاشتراك"
-              ]
+  "version": "1.5.5",
+  "build": 11,
+  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.5/admin-1.5.5.zip",
+  "notes": [
+    "تعزيز الأمان",
+    "رمز الدخول المؤقت صار 12 رقماً"
+  ],
+  "sha256": "f894268ecc903ce1905af7567b4318f053a850d3a0ef9b0e40f77fdff6329be7"
 }
