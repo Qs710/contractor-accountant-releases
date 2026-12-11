@@ -1,12 +1,11 @@
 {
-  "version": "1.3.11",
-  "build": 24,
+  "version": "1.3.12",
+  "build": 25,
   "force": true,
   "shareUrl": "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
   "notes": [
-    "قسم بنود الأمر التغييري في جدول الكميات",
-    "قراءة أدق للأسعار وقيمة العطاء بالذكاء الاصطناعي"
+    "خدمات الذكاء الاصطناعي في تطبيق الشركات للخطتين الاحترافية والمؤسسية"
   ],
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.11/contractor-accountant.apk",
-  "sha256": "0b5b579145978e51f5e19a1ab6f7974ab80e7d6718483be2f626ee668061f227"
+  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.12/contractor-accountant.apk",
+  "sha256": "f88722ee526ba548ef7cf6d17245622a4b81f1fe9a95469d4e6051036ffbeaab"
 }
