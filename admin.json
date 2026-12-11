@@ -1,10 +1,9 @@
 {
-  "version": "1.5.6",
-  "build": 12,
-  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.6/admin-1.5.6.zip",
+  "version": "1.5.7",
+  "build": 13,
+  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.7/admin-1.5.7.zip",
   "notes": [
-    "اختيار نوع خطة الشركة",
-    "الموظفون يظهرون بأسمائهم"
+    "الذكاء الاصطناعي ضمن الاحترافي والمؤسسي فقط"
   ],
-  "sha256": "445f23780f8103d46e04034166748b27f62aa3eaa5e0088857b043c4a86fdea5"
+  "sha256": "14e4863411148e8a71a63692667e456b859016709965c9fa7671a8554e522558"
 }
