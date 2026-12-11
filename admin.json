@@ -1,9 +1,9 @@
 {
-  "version": "1.5.8",
-  "build": 14,
-  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.8/admin-1.5.8.zip",
+  "version": "1.5.9",
+  "build": 15,
+  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.9/admin-1.5.9.zip",
   "notes": [
-    "صفحة الأفراد: التحكم بالحدود والأجهزة (حظر، اشتراك، حذف)"
+    "اختيار الأيام أو عدد المرات لكل خدمة في صفحة الأفراد"
   ],
-  "sha256": "01017944e2b2f2ec9f11bb4f0e767213f7ccf13d972048a67e4c4e859a23f189"
+  "sha256": "8ce53d1f294042f33684abd1902eb54d08ba6f5f21498a0ee4893df29939c789"
 }
