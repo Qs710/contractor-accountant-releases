@@ -1,11 +1,13 @@
 {
-    "version":  "1.3.8",
-    "build":  21,
+    "version":  "1.3.9",
+    "build":  22,
     "force":  true,
     "shareUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
     "notes":  [
-                  "بنود جدول الكميات تُعبأ مع المشروع الجديد بالذكاء الاصطناعي",
-                  "تعبئة الكفالة من صورتها"
+                  "دردشة المدير والموظفين",
+                  "أرشيف المشاريع المنتهية",
+                  "صلاحيات الموظفين يحددها المدير",
+                  "اسم الشركة يُطلب مرة واحدة"
               ],
     "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk"
 }
