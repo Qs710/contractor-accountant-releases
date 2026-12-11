@@ -1,10 +1,11 @@
 {
-    "version":  "1.3.7",
-    "build":  20,
+    "version":  "1.3.8",
+    "build":  21,
     "force":  true,
     "shareUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
     "notes":  [
-                  "تعبئة المشروع الجديد آلياً من وثيقة العطاء وجدول الكميات بالذكاء الاصطناعي"
+                  "بنود جدول الكميات تُعبأ مع المشروع الجديد بالذكاء الاصطناعي",
+                  "تعبئة الكفالة من صورتها"
               ],
     "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk"
 }
