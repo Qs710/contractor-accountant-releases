@@ -1,9 +1,9 @@
 {
-  "version": "1.5.7",
-  "build": 13,
-  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.7/admin-1.5.7.zip",
+  "version": "1.5.8",
+  "build": 14,
+  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.8/admin-1.5.8.zip",
   "notes": [
-    "الذكاء الاصطناعي ضمن الاحترافي والمؤسسي فقط"
+    "صفحة الأفراد: التحكم بالحدود والأجهزة (حظر، اشتراك، حذف)"
   ],
-  "sha256": "14e4863411148e8a71a63692667e456b859016709965c9fa7671a8554e522558"
+  "sha256": "01017944e2b2f2ec9f11bb4f0e767213f7ccf13d972048a67e4c4e859a23f189"
 }
