@@ -1,11 +1,11 @@
 {
-  "version": "1.3.12",
-  "build": 25,
+  "version": "1.3.13",
+  "build": 26,
   "force": true,
   "shareUrl": "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
   "notes": [
-    "خدمات الذكاء الاصطناعي في تطبيق الشركات للخطتين الاحترافية والمؤسسية"
+    "حدود الاستخدام المجاني لتطبيق الأفراد: مدة أو عدد مرات لكل خدمة"
   ],
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.12/contractor-accountant.apk",
-  "sha256": "f88722ee526ba548ef7cf6d17245622a4b81f1fe9a95469d4e6051036ffbeaab"
+  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.13/contractor-accountant.apk",
+  "sha256": "5fe9cc41b01ba892907f0eef8babe1b323c59db91b9e4f501face4bb24312cb0"
 }
