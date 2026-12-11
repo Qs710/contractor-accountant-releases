@@ -1,12 +1,12 @@
 {
-  "version": "1.3.10",
-  "build": 23,
+  "version": "1.3.11",
+  "build": 24,
   "force": true,
   "shareUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
   "notes": [
-    "إصلاح ظهور قائمة حسابات Google عند الحذف والتعديل",
-    "تعزيز أمان التطبيق"
+    "قسم بنود الأمر التغييري في جدول الكميات",
+    "قراءة أدق للأسعار وقيمة العطاء بالذكاء الاصطناعي"
   ],
   "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
-  "sha256": "321d3118d8cd1050ff808cfa72dad78b3082e8c12ee2dbf336ef51918cb81276"
+  "sha256": "04bd1c25cfa4a4e8938d9ae2d95301190c54821f3ef6339bbca7443bb83ee8c7"
 }
