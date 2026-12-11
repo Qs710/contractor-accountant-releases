@@ -1,11 +1,11 @@
 {
-  "version": "1.3.13",
-  "build": 26,
+  "version": "1.3.14",
+  "build": 27,
   "force": true,
   "shareUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
   "notes": [
-    "حدود الاستخدام المجاني لتطبيق الأفراد: مدة أو عدد مرات لكل خدمة"
+    "لكل خدمة في تطبيق الأفراد: حد بالأيام أو بعدد المرات"
   ],
   "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
-  "sha256": "142dc75eaf0317e31f12d76e498f9644e1f1c8e5978ae573e800e236f1ed8bc7"
+  "sha256": "010ab6d6397c01e4806981e145d6345233ad1e8052d212385ad342185928ef53"
 }
