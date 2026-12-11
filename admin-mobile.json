@@ -1,10 +1,10 @@
 {
-  "version": "1.3.6",
-  "build": 11,
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.6/contractor-admin-mobile.apk",
+  "version": "1.3.7",
+  "build": 12,
+  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.7/contractor-admin-mobile.apk",
   "notes": [
-    "تعزيز الأمان",
-    "رمز الدخول المؤقت صار 12 رقماً"
+    "اختيار نوع خطة الشركة",
+    "الموظفون يظهرون بأسمائهم"
   ],
-  "sha256": "8cecdd15e32f1015745668b11b89dc33cb9319fddb2d5a301d1712ffe90e0a5a"
+  "sha256": "9491009cee634595e1655b5d69fa857e0d95b0203b7aa6962a1424695185b2cb"
 }
