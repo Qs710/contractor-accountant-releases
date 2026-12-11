@@ -1,9 +1,9 @@
 {
-  "version": "1.5.9",
-  "build": 15,
-  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.9/admin-1.5.9.zip",
+  "version": "1.5.10",
+  "build": 16,
+  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.10/admin-1.5.10.zip",
   "notes": [
-    "اختيار الأيام أو عدد المرات لكل خدمة في صفحة الأفراد"
+    "التحكم بمنع لقطات الشاشة للشركات والأجهزة"
   ],
-  "sha256": "8ce53d1f294042f33684abd1902eb54d08ba6f5f21498a0ee4893df29939c789"
+  "sha256": "1e3585797c82d373bc373b550acfcb1395151bb3dcb38f4494e8b5f785e8abdf"
 }
