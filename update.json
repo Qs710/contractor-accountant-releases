@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.8",
-    "build":  21,
+    "version":  "1.3.9",
+    "build":  22,
     "force":  true,
     "shareUrl":  "https://drive.google.com/drive/folders/18bszdf6eiUETSiwZZ6__b5quScZ-FvS6",
     "notes":  [
-                  "تعديلات على التعبئة بالذكاء الاصطناعي والعملة"
+                  "رقم الهاتف واسم المدير واسم الشركة إجبارية عند طلب الاشتراك"
               ],
-    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.8/contractor-accountant.apk"
+    "apkUrl":  "https://github.com/Qs710/contractor-accountant-releases/releases/download/v1.3.9/contractor-accountant.apk"
 }
