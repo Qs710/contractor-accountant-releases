@@ -1,11 +1,11 @@
 {
-  "version": "1.3.16",
-  "build": 29,
+  "version": "1.3.17",
+  "build": 30,
   "force": true,
   "shareUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
   "notes": [
-    "رسالة المتبقي ونافذة الترقية في تطبيق الأفراد، وحدود شهرية لكل اشتراك في تطبيق الشركات"
+    "زر حفظ الفاتورة كملف PDF في مجلد التنزيلات بالهاتف"
   ],
   "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
-  "sha256": "cc0bc4957dd124ee5b8b0c5da869034b6fd9f71584a55209ef6f9fdc7e685d47"
+  "sha256": "8b82b4d1a043a10fe9b1700fd2d9f387ceef13d9da538d7f9110c294be699030"
 }
