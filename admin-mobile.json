@@ -1,9 +1,9 @@
 {
-  "version": "1.3.12",
-  "build": 17,
-  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.12/contractor-admin-mobile.apk",
+  "version": "1.3.13",
+  "build": 18,
+  "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-mobile-v1.3.13/contractor-admin-mobile.apk",
   "notes": [
-    "صفحة حدود الاشتراكات للشركات، وقائمة مضغوطة وأسعار الاشتراك في صفحة الأفراد"
+    "قائمة ⋮ لكل حساب: معلومات، تعديل، إعادة تعيين كلمة المرور، حجب، حذف، ومعرّف الجهاز"
   ],
-  "sha256": "7f129d40363adeae83536a9f9ac7758cab27787c78cb9190f4e54683315f4326"
+  "sha256": "2d1d9bee8bf20da963029230997cf305d695cf7013d5a240e1884f0cb1215159"
 }
