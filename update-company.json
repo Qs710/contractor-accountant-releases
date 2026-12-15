@@ -1,11 +1,11 @@
 {
-  "version": "1.3.17",
-  "build": 30,
+  "version": "1.3.18",
+  "build": 31,
   "force": true,
   "shareUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
   "notes": [
-    "زر حفظ الفاتورة كملف PDF في مجلد التنزيلات بالهاتف"
+    "تسجيل خروج من الحسابات القديمة بعد التحديث، ثم ادخل بحسابك من جديد"
   ],
   "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
-  "sha256": "8b82b4d1a043a10fe9b1700fd2d9f387ceef13d9da538d7f9110c294be699030"
+  "sha256": "6ee52b9efe4d7fe5c4e830f203f0ac964bb95eebda52e239a8266a1d8682531e"
 }
