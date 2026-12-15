@@ -1,9 +1,9 @@
 {
-  "version": "1.5.12",
-  "build": 18,
-  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.12/admin-1.5.12.zip",
+  "version": "1.5.13",
+  "build": 19,
+  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.13/admin-1.5.13.zip",
   "notes": [
-    "قائمة ⋮ لكل حساب: معلومات، تعديل، إعادة تعيين كلمة المرور، حجب، حذف، ومعرّف الجهاز"
+    "مفتاح السماح للمدير بإرسال رسائل للموظفين في صفحة المؤسسة"
   ],
-  "sha256": "55201bc7e7218b29a3f89193cc15f8be2693e88e9bc1a741ac32aef74d3d7c26"
+  "sha256": "201a49cf146ddb15fd19e8e344be6ed0065cdd9d645f72913d0110f2d0881644"
 }
