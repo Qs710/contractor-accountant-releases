@@ -1,11 +1,11 @@
 {
-  "version": "1.3.18",
-  "build": 31,
+  "version": "1.3.19",
+  "build": 32,
   "force": true,
   "shareUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
   "notes": [
-    "تسجيل خروج من الحسابات القديمة بعد التحديث، ثم ادخل بحسابك من جديد"
+    "زر الإشعارات، رسالة المدير لكل الموظفين، وموعد اجتماع لكل مشروع مع تقويم الهاتف"
   ],
   "apkUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/company/contractor-accountant-company.apk",
-  "sha256": "6ee52b9efe4d7fe5c4e830f203f0ac964bb95eebda52e239a8266a1d8682531e"
+  "sha256": "a761db3527c19941a26f5710067ebf8a57bd07dd056ecbdc7bcacd0374287c1a"
 }
