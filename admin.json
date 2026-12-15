@@ -1,9 +1,9 @@
 {
-  "version": "1.5.11",
-  "build": 17,
-  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.11/admin-1.5.11.zip",
+  "version": "1.5.12",
+  "build": 18,
+  "zipUrl": "https://github.com/Qs710/contractor-accountant-releases/releases/download/admin-v1.5.12/admin-1.5.12.zip",
   "notes": [
-    "صفحة حدود الاشتراكات للشركات، وقائمة مضغوطة وأسعار الاشتراك في صفحة الأفراد"
+    "قائمة ⋮ لكل حساب: معلومات، تعديل، إعادة تعيين كلمة المرور، حجب، حذف، ومعرّف الجهاز"
   ],
-  "sha256": "524c7f44efec34c46a411105413f8c2e1572d0bfda22f277fecc6f88ee68c4f4"
+  "sha256": "55201bc7e7218b29a3f89193cc15f8be2693e88e9bc1a741ac32aef74d3d7c26"
 }
